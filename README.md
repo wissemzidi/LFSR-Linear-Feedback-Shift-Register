@@ -26,18 +26,14 @@ $$P(x) = 1 + x^3 + x^8$$
 
 ```text
 .
-├── docs/
-│   └── lfsr_schematic.png       # 8-bit LFSR architectural schematic
-├── src/
-│   ├── DFF_RAZ.vhd              # D Flip-Flop (rising-edge, active-low synchronous reset)
-│   ├── DFF_RS.vhd               # D Flip-Flop (rising-edge, active-low asynchronous Set/Reset)
-│   └── LFSR.vhd                 # 8-bit LFSR register (instantiating 8 DFF_RS blocks)
-├── sim/
-│   ├── DFF_RS_TB.vhd            # TestBench for the DFF_RS flip-flop
-│   └── LFSR_TB.vhd              # TestBench for the 8-bit LFSR (> 30,000 ns)
-├── constraints/
-│   └── IO_Constraints.xdc       # Basys 3 pin mapping and clock constraints
-└── README.md
+├── LSFR.srcs/                    # Vivado project sources (VHDL modules, TestBenches, and XDC constraints)
+├── .gitignore                    # Git ignore rules
+├── LICENSE                       # Repository license
+├── LSFR.xpr                      # Xilinx Vivado project file
+├── Projet_application6_2026.pdf  # Project specification and lab manual
+├── README.md                     # Project documentation
+├── schematic.pdf                 # 8-bit LFSR schematic (PDF)
+└── schematic.png                 # 8-bit LFSR schematic image
 ```
 
 ---
