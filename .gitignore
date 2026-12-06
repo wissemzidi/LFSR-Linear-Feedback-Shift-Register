@@ -1,0 +1,55 @@
+# Vivado generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+.cache/
+.data/
+.ipdefs/
+.metadata/
+.jobs/
+tab_*/
+
+# Vivado log, journal, and crash files
+*.jou
+*.log
+*.str
+*.debug
+*.backup.*
+vivado_pid*.str
+hs_err_pid*
+webtalk.*
+
+# Simulation & waveform outputs (keep .wcfg waveform configs)
+*.vcd
+*.saif
+*.tcf
+*.wdb
+xelab.*
+xsim.*
+xvlog.*
+unisims/
+
+# Build, netlist, and checkpoint outputs
+*.bit
+*.bin
+*.mcs
+*.svf
+*.image
+*.dcp
+*.edf
+*.edif
+*.sdf
+*.vdi
+*.rpt
+fsm_encoding.os
+
+# Temporary & OS files
+*.tmp
+*.zip
+*~
+.DS_Store
+Thumbs.db
